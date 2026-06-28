@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Youtube Layout Fix</title>
+    <!-- FontAwesome Links (Cleaned) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Tailwind v4 -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-[#0f0f0f] text-white antialiased">
+<header class="flex items-center justify-between px-4 h-14 sticky top-0 bg-[#0f0f0f] z-50">
+    <div class="flex items-center gap-4">
+        <div class="p-2 hover:bg-[#272727] rounded-full cursor-pointer transition">
+                <i class="fa-solid fa-bars text-xl"></i>
+            </div>
+            <div class="flex items-center gap-1 cursor-pointer">
+                <i class="fa-brands fa-youtube text-red-600 text-2xl"></i>
+                <span class="text-xl font-bold tracking-tighter text-white">YouTube</span>
+            </div>
+        </div>
+        <div class="flex flex-1 max-w-[600px] mx-auto items-center">
+            <div class="flex flex-1 items-center bg-[#121212] border border-[#303030] rounded-l-full px-4 py-2 focus-within:border-blue-500">
+                <input type="text" placeholder="Search" class="w-full bg-transparent outline-none text-sm text-white placeholder-gray-400">
+            </div>
+            <button class="bg-[#222222] border-y border-r border-[#303030] rounded-r-full px-6 py-2 hover:bg-[#272727] cursor-pointer transition">
+                <i class="fa-solid fa-magnifying-glass text-gray-300"></i>
+            </button>
+        </div>
+            <div class="flex items-center gap-3">
+            <div class="w-8 h-8 rounded-full bg-blue-500 flex items-center justify-center font-bold text-sm text-white cursor-pointer">
+                U
+            </div>
+        </div>
+</header>
+    <!-- Pure page ko flex kiya taaki Sidebar aur Main Area aamne-saamne aayein -->
+    <div class="flex min-h-screen">
+        
+        <!-- SIDEBAR -->
+        <aside class="w-64 bg-[#0f0f0f] p-3 h-screen sticky top-0 overflow-y-auto shrink-0 border-r border-neutral-800">
+            <div class="p-3 mb-3 hover:bg-[#272727] w-fit rounded-full cursor-pointer transition">
+                <i class="fa-solid fa-bars text-xl"></i>
+            </div>
+            <ul class="space-y-2">
+                <li class="flex items-center gap-5 px-3 py-2 bg-[#272727] rounded-xl text-sm font-medium cursor-pointer">
+                    <i class="fa-solid fa-house text-lg w-6"></i>Home
+                </li>
+                <li class="flex items-center gap-5 px-3 py-2 hover:bg-[#272727] rounded-xl text-sm font-medium cursor-pointer transition">
+                    <i class="fa-solid fa-bolt text-lg w-6"></i>Shorts
+                </li>
+                <li class="flex items-center gap-5 px-3 py-2 hover:bg-[#272727] rounded-xl text-sm font-medium cursor-pointer transition">
+                    <i class="fa-brands fa-youtube text-lg w-6"></i>Subscription
+                </li>
+                <li class="flex items-center gap-5 px-3 py-2 hover:bg-[#272727] rounded-xl text-sm font-medium cursor-pointer transition">
+                    <i class="fa-regular fa-circle-user text-lg w-6"></i>You
+                </li>
+            </ul>
+        </aside>
+
+        <!-- MAIN CONTENT AREA (Videos Grid) -->
+        <main class="flex-1 p-6 overflow-y-auto">
+            <!-- Grid System for responsive videos -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-4 gap-y-10">
+                
+                <!-- VIDEO CARD 1 -->
+                <article class="group flex flex-col gap-3 cursor-pointer">
+                    <!-- Thumbnail Box with live placeholder image -->
+                    <div class="relative aspect-video rounded-xl overflow-hidden bg-[#272727]">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=500&auto=format&fit=crop" alt="Thumbnail" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    </div>
+                    
+                    <!-- Video Info Area -->
+                    <div class="flex gap-3">
+                        <!-- Channel Logo Image -->
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop" alt="Channel Logo" class="w-9 h-9 rounded-full object-cover shrink-0">
+                        
+                        <!-- Video Text Details -->
+                        <div class="flex flex-col">
+                            <h3 class="text-sm font-semibold line-clamp-2 text-neutral-200 group-hover:text-white">Learn Tailwind CSS v4 in 15 Minutes - YouTube Clone</h3>
+                            <p class="text-xs text-neutral-400 mt-1 hover:text-white">Tech Mastery</p>
+                            <p class="text-xs text-neutral-400">120K views • 2 days ago</p>
+                        </div>
+                    </div> <!-- div closed correctly -->
+                </article>
+
+                <!-- VIDEO CARD 2 (Just for preview) -->
+                <article class="group flex flex-col gap-3 cursor-pointer">
+                    <div class="relative aspect-video rounded-xl overflow-hidden bg-[#272727]">
+                        <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?w=500&auto=format&fit=crop" alt="Thumbnail" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    </div>
+                    <div class="flex gap-3">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format&fit=crop" alt="Channel Logo" class="w-9 h-9 rounded-full object-cover shrink-0">
+                        <div class="flex flex-col">
+                            <h3 class="text-sm font-semibold line-clamp-2 text-neutral-200">How to fix CSS Bugs easily!</h3>
+                            <p class="text-xs text-neutral-400 mt-1">Code With Me</p>
+                            <p class="text-xs text-neutral-400">45K views • 5 hours ago</p>
+                        </div>
+                    </div>
+                </article>
+                <article class="group flex flex-col gap-3 cursor-pointer">
+                    <div class="relative aspect-video rounded-xl overflow-hidden bg-[#272727]">
+                        <img src="image2.png" alt="Thumbnail" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    </div>
+                    <div class="flex gap-3">
+                         <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format&fit=crop" alt="Channel Logo" class="w-9 h-9 rounded-full object-cover shrink-0">
+                         <div class="flex flex-col">
+                         <h3 class="text-sm font-awesome line-clamp-2 text-neutral-200">How to Talk in English?</h3>
+                         <p class="text-xs text-neutral-400 mt-1">IIT-Madras</p>
+                         <p class="text-xs text-neutral-400">1M views • 1 hour ago </p>
+                         </div>
+                    </div>
+
+                </article>
+                <article class="group flex flex-col gap-3 cursor-pointer">
+                    <!-- Thumbnail Box with live placeholder image -->
+                    <div class="relative aspect-video rounded-xl overflow-hidden bg-[#272727]">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=500&auto=format&fit=crop" alt="Thumbnail" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    </div>
+                    
+                    <!-- Video Info Area -->
+                    <div class="flex gap-3">
+                        <!-- Channel Logo Image -->
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop" alt="Channel Logo" class="w-9 h-9 rounded-full object-cover shrink-0">
+                        
+                        <!-- Video Text Details -->
+                        <div class="flex flex-col">
+                            <h3 class="text-sm font-semibold line-clamp-2 text-neutral-200 group-hover:text-white">Learn Tailwind CSS v4 in 15 Minutes - YouTube Clone</h3>
+                            <p class="text-xs text-neutral-400 mt-1 hover:text-white">Tech Mastery</p>
+                            <p class="text-xs text-neutral-400">120K views • 2 days ago</p>
+                        </div>
+                    </div> <!-- div closed correctly -->
+                </article>
+                <article class="group flex flex-col gap-3 cursor-pointer">
+                    <!-- Thumbnail Box with live placeholder image -->
+                    <div class="relative aspect-video rounded-xl overflow-hidden bg-[#272727]">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=500&auto=format&fit=crop" alt="Thumbnail" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    </div>
+                    
+                    <!-- Video Info Area -->
+                    <div class="flex gap-3">
+                        <!-- Channel Logo Image -->
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop" alt="Channel Logo" class="w-9 h-9 rounded-full object-cover shrink-0">
+                        
+                        <!-- Video Text Details -->
+                        <div class="flex flex-col">
+                            <h3 class="text-sm font-semibold line-clamp-2 text-neutral-200 group-hover:text-white">Learn Tailwind CSS v4 in 15 Minutes - YouTube Clone</h3>
+                            <p class="text-xs text-neutral-400 mt-1 hover:text-white">Tech Mastery</p>
+                            <p class="text-xs text-neutral-400">120K views • 2 days ago</p>
+                        </div>
+                    </div> <!-- div closed correctly -->
+                </article><article class="group flex flex-col gap-3 cursor-pointer">
+                    <!-- Thumbnail Box with live placeholder image -->
+                    <div class="relative aspect-video rounded-xl overflow-hidden bg-[#272727]">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=500&auto=format&fit=crop" alt="Thumbnail" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    </div>
+                    
+                    <!-- Video Info Area -->
+                    <div class="flex gap-3">
+                        <!-- Channel Logo Image -->
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop" alt="Channel Logo" class="w-9 h-9 rounded-full object-cover shrink-0">
+                        
+                        <!-- Video Text Details -->
+                        <div class="flex flex-col">
+                            <h3 class="text-sm font-semibold line-clamp-2 text-neutral-200 group-hover:text-white">Learn Tailwind CSS v4 in 15 Minutes - YouTube Clone</h3>
+                            <p class="text-xs text-neutral-400 mt-1 hover:text-white">Tech Mastery</p>
+                            <p class="text-xs text-neutral-400">120K views • 2 days ago</p>
+                        </div>
+                    </div> <!-- div closed correctly -->
+                </article><article class="group flex flex-col gap-3 cursor-pointer">
+                    <!-- Thumbnail Box with live placeholder image -->
+                    <div class="relative aspect-video rounded-xl overflow-hidden bg-[#272727]">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=500&auto=format&fit=crop" alt="Thumbnail" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    </div>
+                    
+                    <!-- Video Info Area -->
+                    <div class="flex gap-3">
+                        <!-- Channel Logo Image -->
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop" alt="Channel Logo" class="w-9 h-9 rounded-full object-cover shrink-0">
+                        
+                        <!-- Video Text Details -->
+                        <div class="flex flex-col">
+                            <h3 class="text-sm font-semibold line-clamp-2 text-neutral-200 group-hover:text-white">Learn Tailwind CSS v4 in 15 Minutes - YouTube Clone</h3>
+                            <p class="text-xs text-neutral-400 mt-1 hover:text-white">Tech Mastery</p>
+                            <p class="text-xs text-neutral-400">120K views • 2 days ago</p>
+                        </div>
+                    </div> <!-- div closed correctly -->
+                </article><article class="group flex flex-col gap-3 cursor-pointer">
+                    <!-- Thumbnail Box with live placeholder image -->
+                    <div class="relative aspect-video rounded-xl overflow-hidden bg-[#272727]">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=500&auto=format&fit=crop" alt="Thumbnail" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    </div>
+                    
+                    <!-- Video Info Area -->
+                    <div class="flex gap-3">
+                        <!-- Channel Logo Image -->
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop" alt="Channel Logo" class="w-9 h-9 rounded-full object-cover shrink-0">
+                        
+                        <!-- Video Text Details -->
+                        <div class="flex flex-col">
+                            <h3 class="text-sm font-semibold line-clamp-2 text-neutral-200 group-hover:text-white">Learn Tailwind CSS v4 in 15 Minutes - YouTube Clone</h3>
+                            <p class="text-xs text-neutral-400 mt-1 hover:text-white">Tech Mastery</p>
+                            <p class="text-xs text-neutral-400">120K views • 2 days ago</p>
+                        </div>
+                    </div> <!-- div closed correctly -->
+                </article><article class="group flex flex-col gap-3 cursor-pointer">
+                    <!-- Thumbnail Box with live placeholder image -->
+                    <div class="relative aspect-video rounded-xl overflow-hidden bg-[#272727]">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=500&auto=format&fit=crop" alt="Thumbnail" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    </div>
+                    
+                    <!-- Video Info Area -->
+                    <div class="flex gap-3">
+                        <!-- Channel Logo Image -->
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop" alt="Channel Logo" class="w-9 h-9 rounded-full object-cover shrink-0">
+                        
+                        <!-- Video Text Details -->
+                        <div class="flex flex-col">
+                            <h3 class="text-sm font-semibold line-clamp-2 text-neutral-200 group-hover:text-white">Learn Tailwind CSS v4 in 15 Minutes - YouTube Clone</h3>
+                            <p class="text-xs text-neutral-400 mt-1 hover:text-white">Tech Mastery</p>
+                            <p class="text-xs text-neutral-400">120K views • 2 days ago</p>
+                        </div>
+                    </div> <!-- div closed correctly -->
+                </article><article class="group flex flex-col gap-3 cursor-pointer">
+                    <!-- Thumbnail Box with live placeholder image -->
+                    <div class="relative aspect-video rounded-xl overflow-hidden bg-[#272727]">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=500&auto=format&fit=crop" alt="Thumbnail" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    </div>
+                    
+                    <!-- Video Info Area -->
+                    <div class="flex gap-3">
+                        <!-- Channel Logo Image -->
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop" alt="Channel Logo" class="w-9 h-9 rounded-full object-cover shrink-0">
+                        
+                        <!-- Video Text Details -->
+                        <div class="flex flex-col">
+                            <h3 class="text-sm font-semibold line-clamp-2 text-neutral-200 group-hover:text-white">Learn Tailwind CSS v4 in 15 Minutes - YouTube Clone</h3>
+                            <p class="text-xs text-neutral-400 mt-1 hover:text-white">Tech Mastery</p>
+                            <p class="text-xs text-neutral-400">120K views • 2 days ago</p>
+                        </div>
+                    </div> <!-- div closed correctly -->
+                </article>
+                <article class="group flex flex-col gap-3 cursor-pointer">
+                    <!-- Thumbnail Box with live placeholder image -->
+                    <div class="relative aspect-video rounded-xl overflow-hidden bg-[#272727]">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=500&auto=format&fit=crop" alt="Thumbnail" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    </div>
+                    
+                    <!-- Video Info Area -->
+                    <div class="flex gap-3">
+                        <!-- Channel Logo Image -->
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop" alt="Channel Logo" class="w-9 h-9 rounded-full object-cover shrink-0">
+                        
+                        <!-- Video Text Details -->
+                        <div class="flex flex-col">
+                            <h3 class="text-sm font-semibold line-clamp-2 text-neutral-200 group-hover:text-white">Learn Tailwind CSS v4 in 15 Minutes - YouTube Clone</h3>
+                            <p class="text-xs text-neutral-400 mt-1 hover:text-white">Tech Mastery</p>
+                            <p class="text-xs text-neutral-400">120K views • 2 days ago</p>
+                        </div>
+                    </div> <!-- div closed correctly -->
+                </article><article class="group flex flex-col gap-3 cursor-pointer">
+                    <!-- Thumbnail Box with live placeholder image -->
+                    <div class="relative aspect-video rounded-xl overflow-hidden bg-[#272727]">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=500&auto=format&fit=crop" alt="Thumbnail" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    </div>
+                    
+                    <!-- Video Info Area -->
+                    <div class="flex gap-3">
+                        <!-- Channel Logo Image -->
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop" alt="Channel Logo" class="w-9 h-9 rounded-full object-cover shrink-0">
+                        
+                        <!-- Video Text Details -->
+                        <div class="flex flex-col">
+                            <h3 class="text-sm font-semibold line-clamp-2 text-neutral-200 group-hover:text-white">Learn Tailwind CSS v4 in 15 Minutes - YouTube Clone</h3>
+                            <p class="text-xs text-neutral-400 mt-1 hover:text-white">Tech Mastery</p>
+                            <p class="text-xs text-neutral-400">120K views • 2 days ago</p>
+                        </div>
+                    </div> <!-- div closed correctly -->
+                </article><article class="group flex flex-col gap-3 cursor-pointer">
+                    <!-- Thumbnail Box with live placeholder image -->
+                    <div class="relative aspect-video rounded-xl overflow-hidden bg-[#272727]">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=500&auto=format&fit=crop" alt="Thumbnail" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    </div>
+                    
+                    <!-- Video Info Area -->
+                    <div class="flex gap-3">
+                        <!-- Channel Logo Image -->
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop" alt="Channel Logo" class="w-9 h-9 rounded-full object-cover shrink-0">
+                        
+                        <!-- Video Text Details -->
+                        <div class="flex flex-col">
+                            <h3 class="text-sm font-semibold line-clamp-2 text-neutral-200 group-hover:text-white">Learn Tailwind CSS v4 in 15 Minutes - YouTube Clone</h3>
+                            <p class="text-xs text-neutral-400 mt-1 hover:text-white">Tech Mastery</p>
+                            <p class="text-xs text-neutral-400">120K views • 2 days ago</p>
+                        </div>
+                    </div> <!-- div closed correctly -->
+                </article><article class="group flex flex-col gap-3 cursor-pointer">
+                    <!-- Thumbnail Box with live placeholder image -->
+                    <div class="relative aspect-video rounded-xl overflow-hidden bg-[#272727]">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=500&auto=format&fit=crop" alt="Thumbnail" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    </div>
+                    
+                    <!-- Video Info Area -->
+                    <div class="flex gap-3">
+                        <!-- Channel Logo Image -->
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop" alt="Channel Logo" class="w-9 h-9 rounded-full object-cover shrink-0">
+                        
+                        <!-- Video Text Details -->
+                        <div class="flex flex-col">
+                            <h3 class="text-sm font-semibold line-clamp-2 text-neutral-200 group-hover:text-white">Learn Tailwind CSS v4 in 15 Minutes - YouTube Clone</h3>
+                            <p class="text-xs text-neutral-400 mt-1 hover:text-white">Tech Mastery</p>
+                            <p class="text-xs text-neutral-400">120K views • 2 days ago</p>
+                        </div>
+                    </div> <!-- div closed correctly -->
+                </article><article class="group flex flex-col gap-3 cursor-pointer">
+                    <!-- Thumbnail Box with live placeholder image -->
+                    <div class="relative aspect-video rounded-xl overflow-hidden bg-[#272727]">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=500&auto=format&fit=crop" alt="Thumbnail" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    </div>
+                    
+                    <!-- Video Info Area -->
+                    <div class="flex gap-3">
+                        <!-- Channel Logo Image -->
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop" alt="Channel Logo" class="w-9 h-9 rounded-full object-cover shrink-0">
+                        
+                        <!-- Video Text Details -->
+                        <div class="flex flex-col">
+                            <h3 class="text-sm font-semibold line-clamp-2 text-neutral-200 group-hover:text-white">Learn Tailwind CSS v4 in 15 Minutes - YouTube Clone</h3>
+                            <p class="text-xs text-neutral-400 mt-1 hover:text-white">Tech Mastery</p>
+                            <p class="text-xs text-neutral-400">120K views • 2 days ago</p>
+                        </div>
+                    </div> <!-- div closed correctly -->
+                </article><article class="group flex flex-col gap-3 cursor-pointer">
+                    <!-- Thumbnail Box with live placeholder image -->
+                    <div class="relative aspect-video rounded-xl overflow-hidden bg-[#272727]">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=500&auto=format&fit=crop" alt="Thumbnail" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    </div>
+                    
+                    <!-- Video Info Area -->
+                    <div class="flex gap-3">
+                        <!-- Channel Logo Image -->
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop" alt="Channel Logo" class="w-9 h-9 rounded-full object-cover shrink-0">
+                        
+                        <!-- Video Text Details -->
+                        <div class="flex flex-col">
+                            <h3 class="text-sm font-semibold line-clamp-2 text-neutral-200 group-hover:text-white">Learn Tailwind CSS v4 in 15 Minutes - YouTube Clone</h3>
+                            <p class="text-xs text-neutral-400 mt-1 hover:text-white">Tech Mastery</p>
+                            <p class="text-xs text-neutral-400">120K views • 2 days ago</p>
+                        </div>
+                    </div> <!-- div closed correctly -->
+                </article>
+                
+                
+
+            </div>
+        </main>
+
+    </div> <!-- Main flex wrapper closed -->
+
+</body>
+</html>
